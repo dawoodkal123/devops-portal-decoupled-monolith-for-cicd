@@ -1,4 +1,4 @@
-# Frontend image, built in two stages
+# Frontend image, built in two stages forr
 
 # ---- Stage 1: build the React app with Node.js ---
 FROM node:22-alpine AS build
